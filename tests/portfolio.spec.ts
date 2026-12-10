@@ -1,6 +1,7 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { readFile } from "node:fs/promises";
+import { projects } from "../src/data/profile";
 
 const root = "/";
 const routes = [
@@ -94,16 +95,17 @@ test("navigation and repositories work without JavaScript", async ({
   await expect(page).toHaveURL(/\/projetos\/$/);
   await expect(
     page.getByRole("link", { name: "Repositório no GitHub" }),
-  ).toHaveCount(1);
+  ).toHaveCount(projects.length);
   await context.close();
 });
 
 test("filters, modal, focus restoration and background scroll", async ({
   page,
 }) => {
+  const devopsCount = projects.filter((p) => p.category === "DevOps").length;
   await page.goto(root + "projetos/");
   await page.getByRole("button", { name: "DevOps", exact: true }).click();
-  await expect(page.locator(".project-card")).toHaveCount(1);
+  await expect(page.locator(".project-card")).toHaveCount(devopsCount);
   const trigger = page.getByRole("button", {
     name: "Explorar projeto: Swing Music: seu próprio music player",
     exact: true,
@@ -130,16 +132,19 @@ test("filters, modal, focus restoration and background scroll", async ({
     .getByRole("button", { name: "Fechar detalhes do projeto" })
     .click();
   await expect(dialog).not.toBeVisible();
-  for (const category of ["Backend", "Software Engineer", "Full Stack"]) {
+  for (const category of ["Backend", "Software Engineer", "Full Stack"] as const) {
+    const expectedCount = projects.filter((p) => p.category === category).length;
     await page.getByRole("button", { name: category, exact: true }).click();
-    await expect(page.locator(".project-card")).toHaveCount(0);
-    await expect(page.locator(".empty-projects")).toBeVisible();
+    await expect(page.locator(".project-card")).toHaveCount(expectedCount);
+    if (expectedCount === 0) {
+      await expect(page.locator(".empty-projects")).toBeVisible();
+    }
   }
   await expect(
     page.getByRole("button", { name: "Estudos", exact: true }),
   ).toHaveCount(0);
   await page.getByRole("button", { name: "Todos", exact: true }).click();
-  await expect(page.locator(".project-card")).toHaveCount(1);
+  await expect(page.locator(".project-card")).toHaveCount(projects.length);
 });
 
 test("legacy links, skip link, service briefing and direct reload", async ({

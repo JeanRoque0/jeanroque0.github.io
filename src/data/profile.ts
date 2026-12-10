@@ -194,45 +194,46 @@ export const projects: Project[] = [
     url: "https://github.com/JeanRoque0/swing-music-playbook",
   },
   {
-    title: "Vault Playbook (HashiCorp Vault + Ansible)",
+    title: "Broto Infraestrutura AWS (Terraform)",
     category: "DevOps",
     description:
-      "Automação de provisionamento e configuração do HashiCorp Vault com Ansible Playbooks e infraestrutura como código.",
+      "Arquitetura de infraestrutura na AWS provisionada via Terraform com validação automatizada em GitHub Actions e documentação de estimativa de custos.",
     highlights: [
-      "Padronização de deploy de gerenciamento de segredos com playbooks idempotentes.",
+      "Módulos IaC organizados com validação contínua de sintaxe e segurança em CI.",
+      "Análise detalhada de custos cloud em documentação dedicada.",
     ],
-    tags: ["HashiCorp Vault", "Ansible", "IaC", "Linux", "Segurança"],
-    url: "https://github.com/JeanRoque0/vault-playbook",
+    tags: ["AWS", "Terraform", "IaC", "GitHub Actions", "FinOps"],
+    url: "https://github.com/JeanRoque0/broto-infra-tf",
   },
   {
-    title: "CI Golang + SonarCloud",
+    title: "Desafio DevOps & CI/CD",
     category: "DevOps",
     description:
-      "Aplicação em Go com suíte de testes unitários e pipeline de análise estática de qualidade e segurança de código com SonarCloud.",
+      "Ambiente completo com conteinerização de serviços, pipelines de integração contínua no GitHub Actions e automação de deploy.",
     highlights: [
-      "Integração de testes automatizados e Quality Gate contínuo no workflow de CI.",
+      "Orquestração de containers de aplicação backend e automação de fluxo CI.",
     ],
-    tags: ["Go", "CI/CD", "SonarCloud", "Testes Unitários"],
-    url: "https://github.com/JeanRoque0/ci-golang",
+    tags: ["Docker", "CI/CD", "GitHub Actions", "PHP", "Linux"],
+    url: "https://github.com/JeanRoque0/desafio-devops-basico",
   },
   {
-    title: "AWS EC2 + PHP + Nginx IaC",
+    title: "Full Cycle: Docker, Cloud & Microsserviços",
     category: "DevOps",
     description:
-      "Provisionamento e configuração de ambiente web PHP com Nginx em instâncias AWS EC2.",
+      "Repositório técnico com laboratórios práticos de Docker, comunicação entre serviços, arquitetura distribuída e engenharia DevOps.",
     highlights: [
-      "Estrutura reproduzível para deploy de aplicações PHP em produção na AWS.",
+      "Construção de imagens otimizadas, redes de containers e integração entre microsserviços.",
     ],
-    tags: ["AWS", "EC2", "Nginx", "PHP", "Linux"],
-    url: "https://github.com/JeanRoque0/aws-ec2-php-nginx-iac",
+    tags: ["Docker", "Microsserviços", "DevOps", "Arquitetura", "CI/CD"],
+    url: "https://github.com/JeanRoque0/fullcycle-cursos",
   },
   {
     title: "Base NestJS (Observabilidade, Docker & AWS)",
     category: "Backend",
     description:
-      "Template/base de serviço NestJS focado em alto monitoramento, observabilidade, escalonamento e integração com infraestrutura AWS/Terraform.",
+      "Template de serviço NestJS focado em alto monitoramento, observabilidade, escalonamento e integração com infraestrutura AWS/Terraform.",
     highlights: [
-      "Arquitetura modular em TypeScript com conteinerização Docker e foco em métricas/observabilidade.",
+      "Arquitetura modular em TypeScript com conteinerização Docker e foco em métricas e observabilidade.",
     ],
     tags: ["Node.js", "TypeScript", "NestJS", "Docker", "Observabilidade", "AWS"],
     url: "https://github.com/JeanRoque0/base-nestjs",
@@ -289,21 +290,21 @@ export const projects: Project[] = [
     description:
       "Configuração completa de ambiente Linux focado em produtividade extrema via terminal, Neovim e automações de fluxo de trabalho.",
     highlights: [
-      "Ambiente reproduzível sem dependência de interface pesada, otimizado para desenvolvimento backend/DevOps.",
+      "Ambiente reproduzível sem dependência de interface pesada, otimizado para desenvolvimento backend e DevOps.",
     ],
     tags: ["Linux", "Shell", "Neovim", "Produtividade", "Terminal"],
     url: "https://github.com/JeanRoque0/linux-workspace",
   },
   {
-    title: "Projetos Práticos em React.js",
+    title: "Portfólio SSR (React, TypeScript & Playwright)",
     category: "Full Stack",
     description:
-      "Aplicações e interfaces web modernas desenvolvidas com React.js, JavaScript/TypeScript e consumo de APIs.",
+      "Aplicação web estática e SSR em React, TypeScript e Vite com suíte E2E Playwright, acessibilidade WCAG AA e deploy contínuo no GitHub Pages.",
     highlights: [
-      "Componentização, gerenciamento de estado e integração com backends REST.",
+      "Renderização pré-renderizada (SSR), SEO técnico completo e testes automatizados de acessibilidade.",
     ],
-    tags: ["React", "JavaScript", "TypeScript", "Frontend"],
-    url: "https://github.com/JeanRoque0/projetos-react-js",
+    tags: ["React", "TypeScript", "Vite", "SSR", "Playwright", "CI/CD"],
+    url: "https://github.com/JeanRoque0/jeanroque0.github.io",
   },
   {
     title: "Backend PHP (Pigz)",
