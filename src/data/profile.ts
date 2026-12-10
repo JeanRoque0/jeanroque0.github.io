@@ -191,6 +191,129 @@ export const projects: Project[] = [
       "Configuração de Linux e implantação da aplicação com Ansible e Docker.",
     ],
     tags: ["AWS", "EC2", "S3", "IAM", "Terraform", "Ansible", "Docker", "Linux"],
-    url: "https://github.com/Jean-V0/swing-music-playbook",
+    url: "https://github.com/JeanRoque0/swing-music-playbook",
+  },
+  {
+    title: "Vault Playbook (HashiCorp Vault + Ansible)",
+    category: "DevOps",
+    description:
+      "Automação de provisionamento e configuração do HashiCorp Vault com Ansible Playbooks e infraestrutura como código.",
+    highlights: [
+      "Padronização de deploy de gerenciamento de segredos com playbooks idempotentes.",
+    ],
+    tags: ["HashiCorp Vault", "Ansible", "IaC", "Linux", "Segurança"],
+    url: "https://github.com/JeanRoque0/vault-playbook",
+  },
+  {
+    title: "CI Golang + SonarCloud",
+    category: "DevOps",
+    description:
+      "Aplicação em Go com suíte de testes unitários e pipeline de análise estática de qualidade e segurança de código com SonarCloud.",
+    highlights: [
+      "Integração de testes automatizados e Quality Gate contínuo no workflow de CI.",
+    ],
+    tags: ["Go", "CI/CD", "SonarCloud", "Testes Unitários"],
+    url: "https://github.com/JeanRoque0/ci-golang",
+  },
+  {
+    title: "AWS EC2 + PHP + Nginx IaC",
+    category: "DevOps",
+    description:
+      "Provisionamento e configuração de ambiente web PHP com Nginx em instâncias AWS EC2.",
+    highlights: [
+      "Estrutura reproduzível para deploy de aplicações PHP em produção na AWS.",
+    ],
+    tags: ["AWS", "EC2", "Nginx", "PHP", "Linux"],
+    url: "https://github.com/JeanRoque0/aws-ec2-php-nginx-iac",
+  },
+  {
+    title: "Base NestJS (Observabilidade, Docker & AWS)",
+    category: "Backend",
+    description:
+      "Template/base de serviço NestJS focado em alto monitoramento, observabilidade, escalonamento e integração com infraestrutura AWS/Terraform.",
+    highlights: [
+      "Arquitetura modular em TypeScript com conteinerização Docker e foco em métricas/observabilidade.",
+    ],
+    tags: ["Node.js", "TypeScript", "NestJS", "Docker", "Observabilidade", "AWS"],
+    url: "https://github.com/JeanRoque0/base-nestjs",
+  },
+  {
+    title: "TDD Exchange API (NestJS)",
+    category: "Backend",
+    description:
+      "API backend em NestJS e TypeScript desenvolvida seguindo Test-Driven Development (TDD).",
+    highlights: [
+      "Cobertura de regras de negócio orientada a testes automatizados desde o design inicial.",
+    ],
+    tags: ["Node.js", "TypeScript", "NestJS", "TDD", "Jest"],
+    url: "https://github.com/JeanRoque0/tdd-exchange-nestjs",
+  },
+  {
+    title: "NestJS Clean Architecture",
+    category: "Backend",
+    description:
+      "API em NestJS estruturada com Clean Architecture e testes automatizados desacoplados da camada de framework.",
+    highlights: [
+      "Separação clara entre domínio, casos de uso, repositórios e camada HTTP.",
+    ],
+    tags: ["NestJS", "TypeScript", "Clean Architecture", "Testes"],
+    url: "https://github.com/JeanRoque0/nestjs-clean-arch",
+  },
+  {
+    title: "Projetos & APIs em Go (Golang)",
+    category: "Backend",
+    description:
+      "Coleção de serviços, CLIs e APIs desenvolvidas em Go (Golang) com Fiber e automação via GitHub Actions.",
+    highlights: [
+      "Implementação de APIs leves e concorrentes em Go.",
+    ],
+    tags: ["Go", "Golang", "Fiber", "APIs REST", "GitHub Actions"],
+    url: "https://github.com/JeanRoque0/projects-golang",
+  },
+  {
+    title: "Padrões de Projeto & SOLID em TypeScript",
+    category: "Software Engineer",
+    period: "Jun — Jul 2023",
+    description:
+      "Implementação comentada e prática de Design Patterns (GoF) e princípios SOLID em TypeScript.",
+    highlights: [
+      "Documentação em código demonstrando aplicações reais de padrões criacionais, estruturais e comportamentais.",
+    ],
+    tags: ["TypeScript", "Design Patterns", "SOLID", "OOP"],
+    url: "https://github.com/JeanRoque0/design-pattern-ts",
+  },
+  {
+    title: "My Ultimate Linux Workspace",
+    category: "Software Engineer",
+    period: "Ago 2024 — o momento",
+    description:
+      "Configuração completa de ambiente Linux focado em produtividade extrema via terminal, Neovim e automações de fluxo de trabalho.",
+    highlights: [
+      "Ambiente reproduzível sem dependência de interface pesada, otimizado para desenvolvimento backend/DevOps.",
+    ],
+    tags: ["Linux", "Shell", "Neovim", "Produtividade", "Terminal"],
+    url: "https://github.com/JeanRoque0/linux-workspace",
+  },
+  {
+    title: "Projetos Práticos em React.js",
+    category: "Full Stack",
+    description:
+      "Aplicações e interfaces web modernas desenvolvidas com React.js, JavaScript/TypeScript e consumo de APIs.",
+    highlights: [
+      "Componentização, gerenciamento de estado e integração com backends REST.",
+    ],
+    tags: ["React", "JavaScript", "TypeScript", "Frontend"],
+    url: "https://github.com/JeanRoque0/projetos-react-js",
+  },
+  {
+    title: "Backend PHP (Pigz)",
+    category: "Full Stack",
+    description:
+      "Implementação de APIs e lógica backend em PHP para fluxo de pedidos e regras de negócio.",
+    highlights: [
+      "Estruturação de endpoints REST e modelagem relacional.",
+    ],
+    tags: ["PHP", "APIs REST", "SQL", "Backend"],
+    url: "https://github.com/JeanRoque0/pigz-backend-php",
   },
 ];
